@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-28 12:48:35 PST",
-  "expires_at": "2026-11-28T23:59:59-0800",
+  "last_updated": "2026-11-29 13:12:26 PST",
+  "expires_at": "2026-11-29T23:59:59-0800",
   "deals": [
     {
       "id": "sharks-tacobell-01",
@@ -27,8 +27,64 @@
       "active": true,
       "team_logo_url": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png",
       "restaurant_logo_url": "https://www.google.com/s2/favicons?domain=tacobell.com&sz=128",
-      "activated_by": "Vegas Golden Knights at San Jose Sharks",
-      "expires_at": "2026-11-28T23:59:59-0800"
+      "activated_by": "San Jose Sharks at Colorado Avalanche",
+      "expires_at": "2026-11-29T23:59:59-0800"
+    },
+    {
+      "id": "lafc-ono-01",
+      "team": "LAFC",
+      "team_id": "18966",
+      "league": "mls",
+      "sport": "soccer",
+      "restaurant": "Ono Hawaiian BBQ",
+      "promotion_name": "LAFC Scores First",
+      "trigger": {
+        "type": "stat",
+        "location": "home",
+        "metric": "goals",
+        "threshold": 1
+      },
+      "reward": "$5.99 Chicken Plate Lunch",
+      "coupon_code": "LAFCSCORES",
+      "redemption_method": "Ono Hawaiian BBQ online order",
+      "redemption_window": "Next business day",
+      "valid_states": [
+        "CA"
+      ],
+      "source": "https://www.lafc.com",
+      "active": true,
+      "team_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18966.png",
+      "restaurant_logo_url": "https://www.google.com/s2/favicons?domain=onohawaiianbbq.com&sz=128",
+      "activated_by": "St. Louis CITY SC at LAFC",
+      "expires_at": "2026-11-29T23:59:59-0800"
+    },
+    {
+      "id": "lafc-cfa-01",
+      "team": "LAFC",
+      "team_id": "18966",
+      "league": "mls",
+      "sport": "soccer",
+      "restaurant": "Chick-fil-A",
+      "promotion_name": "LAFC Home Win",
+      "trigger": {
+        "type": "win",
+        "location": "home",
+        "metric": "score",
+        "threshold": null
+      },
+      "reward": "Free Original Chick-fil-A Chicken Sandwich",
+      "coupon_code": "None (Location-based in app)",
+      "redemption_method": "Chick-fil-A App (claim at BMO Stadium)",
+      "redemption_window": "See Chick-fil-A App / SoCal promo terms",
+      "valid_states": [
+        "CA"
+      ],
+      "source": "https://www.cfasocal.com/promotion-details",
+      "team_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/18966.png",
+      "restaurant_logo_url": "https://www.google.com/s2/favicons?domain=chick-fil-a.com&sz=128",
+      "active": true,
+      "activated_by": "St. Louis CITY SC at LAFC",
+      "expires_at": "2026-11-29T23:59:59-0800"
     }
   ]
 }
