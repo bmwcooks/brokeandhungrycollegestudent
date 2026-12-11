@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-09 19:59:35 PST",
-  "expires_at": "2026-12-09T23:59:59-0800",
+  "last_updated": "2026-12-10 22:28:11 PST",
+  "expires_at": "2026-12-10T23:59:59-0800",
   "deals": [
     {
       "id": "sharks-tacobell-01",
@@ -27,8 +27,8 @@
       "active": true,
       "team_logo_url": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png",
       "restaurant_logo_url": "https://www.google.com/s2/favicons?domain=tacobell.com&sz=128",
-      "activated_by": "Seattle Kraken at San Jose Sharks",
-      "expires_at": "2026-12-09T23:59:59-0800"
+      "activated_by": "San Jose Sharks at Los Angeles Kings",
+      "expires_at": "2026-12-10T23:59:59-0800"
     }
   ]
 }
