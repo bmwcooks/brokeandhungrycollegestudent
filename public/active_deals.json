@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-19 09:29:36 PST",
-  "expires_at": "2026-12-19T23:59:59-0800",
+  "last_updated": "2026-12-20 09:39:05 PST",
+  "expires_at": "2026-12-20T23:59:59-0800",
   "deals": [
     {
       "id": "lakers-jack-01",
@@ -27,8 +27,8 @@
       "active": true,
       "team_logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
       "restaurant_logo_url": "https://www.google.com/s2/favicons?domain=jackinthebox.com&sz=128",
-      "activated_by": "Los Angeles Lakers at Minnesota Timberwolves",
-      "expires_at": "2026-12-19T23:59:59-0800"
+      "activated_by": "Los Angeles Lakers at Denver Nuggets",
+      "expires_at": "2026-12-20T23:59:59-0800"
     }
   ]
 }
